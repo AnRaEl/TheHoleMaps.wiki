@@ -18,3 +18,5 @@ How to update existing maps:
 11. Commit
 12. Navigate to a corresponding commit
 13. Repeat steps 3 - 8
+
+[[Enums description|Enums]]
